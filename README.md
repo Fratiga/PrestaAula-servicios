@@ -1,6 +1,7 @@
 # PrestaAula · Microservicios
 
 Dos microservicios en **Spring Boot 4 (Kotlin)** que respaldan la app móvil PrestaAula (préstamo de equipos del CRA, Colegio Marcela Paz).
+La app Android está en <https://github.com/Fratiga/PrestaAula>.
 
 | Servicio | Puerto | Qué guarda | Base de datos |
 |---|---|---|---|
